@@ -24,3 +24,14 @@
 
 ---
 ⭐ Always learning, building, and growing!
+## 🛠️ Technical Skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+
+![AI & Machine Learning](https://img.shields.io/badge/AI%20%26%20Machine%20Learning-8A2BE2?style=for-the-badge)
+
+**Tools:** Git, GitHub, VS Code
